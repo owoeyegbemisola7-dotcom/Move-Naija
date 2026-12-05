@@ -1,0 +1,58 @@
+export const locations = [
+    {
+        id: "1",
+        name: "Ojota Bus Stop",
+        type: "Bus stop",
+        area: "Ojota, Kosofe LGA",
+        icon: "bus-stop",
+    },
+    {
+        id: "2",
+        name: "Ojota Bus Stop",
+        type: "Bus stop",
+        area: "Ogudu Road, Ogudu",
+        icon: "bus-stop",
+    },
+    {
+        id: "3",
+        name: "Ojota Motor Park",
+        type: "Terminal",
+        area: "Ojota, Kosofe LGA",
+        icon: "terminal",
+    },
+    {
+        id: "4",
+        name: "Ojota Interchange",
+        type: "Landmark",
+        area: "Ikorodu Road, Ojota",
+        icon: "landmark",
+    },
+    {
+        id: "5",
+        name: "Ojota Under Bridge",
+        type: "Bus stop",
+        area: "Ojota, Kosofe LGA",
+        icon: "bus-stop",
+    },
+    {
+        id: "6",
+        name: "Ikorodu Garage",
+        type: "Bus stop",
+        area: "Bus stop · Ikorodu",
+        icon: "bus-stop",
+    },
+    {
+        id: "7",
+        name: "Obalende Terminal",
+        type: "Terminal",
+        area: "Terminal · Lagos Island",
+        icon: "terminal",
+    },
+    {
+        id: "8",
+        name: "Ikeja City Mall",
+        type: "Landmark",
+        area: "Landmark · Alausa, Ikeja",
+        icon: "landmark",
+    },
+];
